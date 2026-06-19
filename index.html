@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Resume Optimizer</h1>
+        <p class="subtitle">Improve your resume for a specific job role in seconds.</p>
+
+        <div class="selling-points">
+            <div class="point">
+                <h3>Role-based Resume Improvement</h3>
+                <p>Tailored content that matches your target job description.</p>
+            </div>
+            <div class="point">
+                <h3>Professional English Rewriting</h3>
+                <p>Enhanced language for clarity, impact, and professionalism.</p>
+            </div>
+            <div class="point">
+                <h3>ATS-Friendly Keyword Suggestions</h3>
+                <p>Includes relevant keywords to pass applicant tracking systems.</p>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="resume-input">Paste your resume here</label>
+            <textarea id="resume-input" rows="8" placeholder="Enter your resume content..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="role-input">Target role</label>
+            <input type="text" id="role-input" placeholder="e.g., Marketing Assistant, Data Analyst">
+        </div>
+
+        <div class="button-group">
+            <button id="optimize-btn">Optimize Resume</button>
+            <button id="clear-btn">Clear</button>
+        </div>
+
+        <div class="output-section">
+            <h2>Optimized Resume</h2>
+            <div id="optimized-output" class="output-box"></div>
+            <button id="copy-btn" class="copy-btn">Copy to Clipboard</button>
+        </div>
+
+        <div class="contact-section">
+            <p>Want a custom AI tool like this? Contact me.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
